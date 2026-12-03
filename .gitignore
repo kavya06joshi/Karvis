@@ -1,0 +1,18 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Runtime logs, recordings & debug screenshots
+voice_log.csv
+audio_log/
+debug_*.png
+*.wav
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
